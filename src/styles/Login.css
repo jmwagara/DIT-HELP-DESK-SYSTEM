@@ -1,0 +1,166 @@
+.content {
+  display: flex;
+  justify-content: center;
+  background-color: #e7e7e7;
+}
+
+.form-container {
+  background: #fff;
+  text-align: center;
+  padding: 30px 60px;
+  padding-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin-top: 70px;
+  margin-bottom: 70px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.form-container.login {
+  height: 480px;
+}
+
+.DIT-logo {
+  width: 130px;
+  margin-bottom: 25px;
+}
+.login-text {
+  margin-bottom: 20px;
+}
+
+input,
+select {
+  font-family: "Nunito";
+  width: 100%;
+  padding: 10px;
+  outline: none;
+  margin-bottom: 15px;
+  position: relative;
+  border: 1px solid rgb(180, 180, 180);
+  border-radius: 5px;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+input:focus {
+  border-color: #095397;
+}
+
+.password {
+  width: 275px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  cursor: pointer;
+  color: #888;
+  right: 10px;
+}
+
+.password-toggle.login {
+  margin-top: -13px;
+}
+
+.forgot-pass {
+  align-self: flex-end;
+  font-size: 15px;
+}
+
+.btn {
+  font-family: "Nunito";
+  width: 100%;
+  padding: 10px;
+  outline: none;
+  border: none;
+  margin-bottom: 15px;
+  border-radius: 7px;
+  background-color: #2674bd;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.15s;
+}
+
+.btn:hover {
+  background-color: #1e5d98;
+}
+
+.btn:disabled {
+  background-color: #7caee9;
+  cursor: not-allowed;
+}
+
+.error-message {
+  margin-top: 5px;
+  margin-bottom: 15px;
+  color: red;
+}
+
+.success-message {
+  margin-top: 5px;
+  margin-bottom: 15px;
+  color: green;
+}
+
+.reset-instructions {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #555;
+  text-align: center;
+  max-width: 275px;
+}
+
+a {
+  text-decoration: none;
+  color: #1a85b2;
+}
+
+.register-text {
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  .form-container.register.admin {
+    border: unset;
+    box-shadow: unset;
+    margin-top: 70px;
+  }
+}
+
+@media (max-width: 450px) {
+  .form-container.login {
+    padding: 27px;
+  }
+
+  .register-text {
+    font-size: 14px;
+  }
+
+  .forgot-pass {
+    font-size: 14px;
+  }
+
+  .reset-instructions {
+    font-size: 13px;
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}

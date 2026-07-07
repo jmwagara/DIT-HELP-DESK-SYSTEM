@@ -1,0 +1,119 @@
+/* Import our custom Quill styles */
+@import "../../../styles/quill-styles.css";
+
+.ticket-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+.ticket-status.open {
+  background-color: #2674bd;
+}
+
+.ticket-status.in-progress {
+  background-color: #ff9800;
+}
+
+.ticket-status.closed {
+  background-color: #4caf50;
+}
+
+.comment {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  max-width: 800px;
+  margin-top: 10px;
+}
+
+.comment-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.comment-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ccc;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.comment-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.comment-author {
+  font-weight: bold;
+}
+
+.comment-time {
+  font-size: 0.8em;
+  color: #6c757d;
+}
+
+.comment-body p {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .ticket-status {
+    margin-top: 5px;
+  }
+}
+
+@media (max-width: 575px) {
+  .comment-body p {
+    font-size: 15px;
+  }
+
+  .ticket-status {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+}
+
+.attachment-download-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  background-color: #2674bd;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.attachment-download-btn:hover {
+  background-color: #1e5d98;
+}
+
+.admin-attachment-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+}

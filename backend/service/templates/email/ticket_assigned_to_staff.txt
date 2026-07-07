@@ -1,0 +1,19 @@
+Hello {{ user.first_name }},
+
+A ticket has been assigned to you for handling.
+
+TICKET DETAILS:
+Ticket ID: #{{ ticket.id }}
+Subject: {{ ticket.title }}
+Category: {{ category_display }}
+Status: {{ status_display }}
+Submitter: {{ ticket.user.first_name }} {{ ticket.user.last_name }}
+
+Please review this ticket and take appropriate action as soon as possible.
+You can view the full ticket details by logging into your account.
+
+Best regards,
+UDSM Service Desk System
+
+---
+This is an automated message. Please do not reply to this email. 

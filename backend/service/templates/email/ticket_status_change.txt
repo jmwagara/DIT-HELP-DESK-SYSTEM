@@ -1,0 +1,22 @@
+Hello {{ user.first_name }},
+
+We're writing to inform you that the status of your ticket has been updated.
+
+STATUS UPDATE:
+Previous Status: {{ previous_status_display }}
+New Status: {{ new_status_display }}
+
+TICKET DETAILS:
+Ticket ID: #{{ ticket.id }}
+Subject: {{ ticket.title }}
+Category: {{ category_display }}
+
+You can check the full details of your ticket by logging into your account.
+
+Thank you for your patience.
+
+Best regards,
+UDSM Service Desk System
+
+---
+This is an automated message. Please do not reply to this email. 

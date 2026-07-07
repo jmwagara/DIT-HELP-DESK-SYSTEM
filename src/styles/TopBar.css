@@ -1,0 +1,70 @@
+.top-bar {
+  background-color: #ffff;
+  color: rgb(0, 0, 0);
+  padding: 18px;
+  width: 100%;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: flex-end;
+  z-index: 1;
+}
+
+.top-bar .user-menu {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  margin-right: 20px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.user-menu .profile-icon {
+  width: 23px;
+  height: 23px;
+  margin-right: 10px;
+}
+
+.user-menu .arrow-icon {
+  margin-right: 10px;
+  margin-left: 8px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-menu ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown-menu ul li {
+  padding: 10px 20px;
+  cursor: pointer;
+  width: 130px;
+}
+
+.dropdown-menu ul li:hover {
+  background-color: #f1f1f1;
+}
+
+@media (max-width: 768px) {
+  .user-menu .profile-icon,
+  .user-menu .arrow-icon,
+  .user-menu span {
+    display: none;
+  }
+
+  .top-bar {
+    position: fixed;
+    padding: 28px;
+  }
+}

@@ -1,0 +1,51 @@
+{% load i18n %}
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Account Approved</title>
+  </head>
+  <body>
+    <h2>Account Approved</h2>
+    <p>Hello {{ user.first_name }},</p>
+
+    <p>
+      We are pleased to inform you that your account has been approved by an
+      administrator! You can now log in to the system and access all the
+      features.
+    </p>
+
+    <p>Please click the button below to go to the login page:</p>
+
+    <p style="text-align: center; margin: 30px 0">
+      <a
+        href="{{ protocol }}://{{ domain }}/login"
+        style="
+          background-color: #4caf50;
+          color: white;
+          padding: 14px 20px;
+          text-align: center;
+          text-decoration: none;
+          display: inline-block;
+          border-radius: 4px;
+          font-weight: bold;
+        "
+      >
+        Login to Your Account
+      </a>
+    </p>
+
+    <p>
+      If the button above doesn't work, you can copy and paste this URL into
+      your browser:
+      <br />
+      {{ protocol }}://{{ domain }}/login
+    </p>
+
+    <p>
+      If you have any questions or need assistance, please don't hesitate to
+      contact us.
+    </p>
+
+    <p>Best regards,<br />{{ site_name }} Team</p>
+  </body>
+</html>

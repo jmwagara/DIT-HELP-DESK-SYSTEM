@@ -1,0 +1,163 @@
+.notification-container {
+  padding: 30px 60px;
+  padding-left: 90px;
+  padding-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 90%;
+}
+
+.search-box {
+  position: relative;
+  width: 100%;
+}
+
+.search-box input {
+  padding-left: 35px;
+  margin-bottom: 0;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+}
+
+.search-container {
+  width: 100%;
+}
+
+.notification-alert-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.notification-alert-container h3 {
+  margin-bottom: 10px;
+}
+
+.notification-alert-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(250, 250, 250);
+  border: 1px solid rgb(190, 190, 190);
+  padding: 12px;
+  gap: 5px;
+}
+
+.notification-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.notification-left-text {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+}
+
+.notification-right {
+  display: flex;
+  gap: 5px;
+}
+
+.notification-right-icon {
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.delete {
+  background-color: #de3825;
+}
+
+.read-btn {
+  width: 180px;
+  padding: 11px 10px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  font-size: 15.35px;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  outline: none;
+  background-color: #2674bd;
+  color: white;
+  cursor: pointer;
+  font-family: Nunito;
+  transition: 0.2s;
+}
+
+.read-btn:hover {
+  background-color: #1e5d98;
+}
+
+@media screen and (max-width: 1024px) {
+  .notification-container {
+    padding: 30px 40px;
+  }
+
+  .search-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .notification-alert-box {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 945px) {
+  .notification-alert-box {
+    font-size: 15px;
+  }
+
+  .notification-container {
+    width: 100%;
+    padding: 30px 30px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .notification-container {
+    padding: 20px;
+    padding-top: 90px;
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .notification-container h2 {
+    font-size: 1.5em;
+  }
+
+  .notification-left {
+    gap: 5px;
+  }
+
+  .notification-alert-box {
+    font-size: 14px;
+    padding-left: 4px;
+  }
+
+  .read-btn {
+    width: 100%;
+  }
+
+  .bell-icon {
+    width: 30px;
+  }
+}

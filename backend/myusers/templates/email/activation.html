@@ -1,0 +1,35 @@
+{% load i18n %}
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DIT Help Desk System Account Activation</title>
+  </head>
+  <body>
+    <h2>Account Activation</h2>
+    <p>Hello {{ user.first_name }},</p>
+
+    <p>
+      Thank you for registering with {{ site_name }}. Please go to the following
+      page to activate your email:
+      <a href="{{ protocol }}://{{ domain }}/activate/{{ uid }}/{{ token }}">
+        Activate Account
+      </a>
+    </p>
+
+    <p>
+      If the link above doesn't work, copy and paste this URL into your browser:
+    </p>
+    <p>{{ protocol }}://{{ domain }}/activate/{{ uid }}/{{ token }}</p>
+
+    <p>
+      <strong>Important:</strong> After activating your account, it will need to
+      be approved by an administrator before you can log in. This process may
+      take up to one week. You will not be able to login until your account is
+      approved.
+    </p>
+
+    <p>Thank you for your patience and understanding {{ user.first_name }}.</p>
+
+    <p>Best regards,<br />{{ site_name }} Team</p>
+  </body>
+</html>

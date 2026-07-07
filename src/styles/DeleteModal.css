@@ -1,0 +1,112 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  z-index: 2;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-overlay.closing {
+  opacity: 0;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 5px;
+  text-align: center;
+  transform: scale(0.8);
+  opacity: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.modal-overlay.active .modal-content {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.modal-overlay.closing .modal-content {
+  transform: scale(0.8);
+  opacity: 0;
+}
+
+.top-content {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.top-content h3 {
+  font-size: 22px;
+}
+
+.delete-icon-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background-color: #f7e0e0;
+  border-radius: 50%;
+}
+
+.icon {
+  font-size: 16px;
+}
+
+.delete-icon {
+  color: #da2b2b;
+}
+
+.modal-buttons {
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.modal-buttons button {
+  padding: 5px;
+  width: 50%;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: Nunito;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.modal-delete-button {
+  background-color: #da2b2b;
+  color: white;
+  border: none;
+}
+
+.modal-delete-button:hover {
+  background-color: #ab1111;
+}
+
+.cancel-button {
+  color: #da2b2b;
+  border: 1px solid #da2b2b;
+  background-color: white;
+}
+
+.cancel-button:hover {
+  border: 1px solid #aa1c1c;
+}

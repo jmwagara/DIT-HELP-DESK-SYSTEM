@@ -1,0 +1,174 @@
+.sidebar {
+  width: 100%;
+  background-color: #2674bd;
+  color: white;
+  min-height: 100vh;
+  height: 100%;
+  text-align: center;
+}
+
+.sidebar .logo img {
+  padding-top: 8px;
+  width: 70px;
+  margin-bottom: 8px;
+}
+
+.sidebar-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 14px;
+  font-weight: bold;
+  padding-bottom: 10px;
+  border-bottom: 1px solid white;
+}
+
+.sidebar ul {
+  margin-top: 2px;
+  list-style: none;
+}
+
+.sidebar ul li a {
+  display: flex;
+  align-items: center;
+  color: white;
+  width: 100%;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 13px 8px 10px 15px;
+  transition: background-color 0.3s;
+}
+
+.sidebar ul li a .icon {
+  display: flex;
+  align-items: center;
+  margin-right: 5px;
+  font-size: 16px;
+}
+
+.sidebar ul li .nav-item {
+  display: flex;
+  align-items: center;
+  color: white;
+  width: 100%;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 10px 8px 10px 8px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.sidebar ul li .nav-item .icon {
+  display: flex;
+  align-items: center;
+  margin-right: 8px;
+  font-size: 20px;
+}
+
+.sidebar ul li .nav-item:hover {
+  background-color: #2369aa;
+}
+
+.sidebar ul li a:hover {
+  background-color: #2369aa;
+}
+
+.active-link {
+  background-color: #2369aa;
+}
+
+#navbar {
+  transition: right 0.3s ease;
+}
+
+#navbar.open {
+  right: 0;
+}
+
+.menu-icon {
+  font-size: 1.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #2674bd;
+  cursor: pointer;
+  position: fixed;
+  top: 5px;
+  right: 20px;
+}
+
+.menu-icon.open {
+  display: none;
+}
+
+.logout {
+  display: none;
+}
+
+.close-button {
+  display: block;
+  color: white;
+  position: relative;
+  top: -15px;
+  left: 20px;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+@media (min-width: 769px) {
+  .menu-icon {
+    display: none;
+  }
+
+  .close-button {
+    display: none;
+  }
+
+  .navbar-icons img {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar .logo img {
+    display: none;
+  }
+
+  #navbar {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    position: fixed;
+    top: 0;
+    right: -300px;
+    height: 100vh;
+    background-color: #2674bd;
+    box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
+    padding: 13px 0 0 0px;
+    transition: right 0.5s ease;
+    z-index: 5;
+  }
+
+  .sidebar ul {
+    margin-top: 0px;
+  }
+
+  .navbar-icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 22px;
+  }
+
+  .navbar-icons img {
+    width: 50px;
+    text-align: right;
+    margin-right: 8px;
+  }
+
+  .logout {
+    display: flex;
+  }
+}

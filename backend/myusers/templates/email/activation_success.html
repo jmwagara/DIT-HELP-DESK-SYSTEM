@@ -1,0 +1,26 @@
+{% load i18n %}
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Account Activation Successful</title>
+  </head>
+  <body>
+    <h2>Account Activation Successful</h2>
+    <p>Hello {{ user.first_name }},</p>
+
+    <p>
+      Your account has been successfully activated. Thank you for verifying your
+      email address.
+    </p>
+
+    <p>
+      <strong>Important:</strong> Your account now needs to be approved by an
+      administrator before you can log in. This process may take up to one week.
+      You will receive another email once your account has been approved.
+    </p>
+
+    <p>If you have any questions, please feel free to contact us.</p>
+
+    <p>Best regards,<br />{{ site_name }} Team</p>
+  </body>
+</html>

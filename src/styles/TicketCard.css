@@ -1,0 +1,57 @@
+.ticket-card {
+  border: 1px solid rgb(200, 200, 200);
+  background-color: rgb(247, 247, 247);
+  padding-top: 15px;
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 270px;
+}
+
+.ticket-card h2 {
+  padding-left: 20px;
+  font-size: 23px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgb(200, 200, 200);
+}
+
+.ticket-details {
+  padding-left: 20px;
+  font-size: 18px;
+  display: flex;
+  gap: 5px;
+}
+
+.ticket-card button {
+  font-family: Nunito;
+  padding: 10px;
+  background-color: #2674bd;
+  color: white;
+  cursor: pointer;
+  border-radius: 7px;
+  text-align: center;
+  border: none;
+  outline: none;
+  width: 130px;
+  font-size: 16px;
+  transition: 0.2s;
+  margin-top: 7px;
+  margin-left: 20px;
+}
+
+.ticket-card button:hover {
+  background-color: #1e5d98;
+}
+
+@media (max-width: 968px) {
+  .ticket-card {
+    width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ticket-details {
+    font-size: 16px;
+  }
+}

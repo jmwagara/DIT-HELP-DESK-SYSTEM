@@ -1,0 +1,458 @@
+/*User Dashboard Styles*/
+.dashboard-container {
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 90%;
+  margin: 0 auto;
+  margin-top: 40px;
+  margin-bottom: 60px;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-container .dashboard-left {
+  color: white;
+  background-color: #2674bd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 25%;
+  height: 100%;
+  padding-top: 50px;
+  border-radius: 8px 0 0 8px;
+}
+
+.dashboard-icon {
+  margin-bottom: 20px;
+}
+.dashboard-left a {
+  color: white;
+  text-align: center;
+  width: 100%;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dashboard-container .dashboard-right {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 40px 30px;
+  padding-bottom: 60px;
+  width: 75%;
+  border-radius: 0 8px 8px 0;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.dashboard-card {
+  padding: 20px;
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  border: 1px solid #e0e0e0;
+  background-color: white;
+  padding: 20px;
+  min-width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.card-content p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+  font-weight: 500;
+}
+
+.card-content h3 {
+  color: #333;
+  font-size: 28px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.dashboard-box {
+  border: 1px solid #e0e0e0;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.dashboard-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-box div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+}
+
+.dashboard-box h3 {
+  color: #333;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+
+.dashboard-box span {
+  color: #666;
+  font-size: 14px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+  display: inline-block;
+}
+
+/*Support and Technician Dashboard Styles*/
+.support-dashboard-container,
+.technician-dashboard-container {
+  padding: 30px 60px;
+  padding-bottom: 80px;
+  padding-left: 80px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin: 40px auto;
+  width: 90%;
+}
+
+.ticket-summary {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.support-dashboard-cards,
+.technician-dashboard-cards {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.dashboard-card.support,
+.dashboard-card.technician {
+  padding: 20px;
+  font-size: 17px;
+  border: 1px solid #e0e0e0;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.dashboard-card.support:hover,
+.dashboard-card.technician:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.support-search,
+.technician-search {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.dashboard-search-input {
+  width: 70%;
+  margin-bottom: 0;
+  font-size: 16px;
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 10px 15px;
+}
+
+.support-search button,
+.technician-search button {
+  font-family: Nunito;
+  padding: 10px 20px;
+  background-color: #2674bd;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  text-align: center;
+  border: none;
+  outline: none;
+  width: 120px;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.support-search button:hover,
+.technician-search button:hover {
+  background-color: #1e5d98;
+}
+
+.recent-tickets {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.ticket-cards {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.ticket-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  width: 100%;
+}
+
+.ticket-link:hover {
+  text-decoration: none;
+}
+
+.loading-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  color: #2674bd;
+  gap: 20px;
+  padding: 40px;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  color: #dc3545;
+  padding: 40px;
+  text-align: center;
+}
+
+.dashboard-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+.dashboard-error h2 {
+  color: #dc3545;
+  margin-bottom: 10px;
+}
+
+.dashboard-error p {
+  color: #6c757d;
+}
+
+@media (max-width: 1050px) {
+  .dashboard-container {
+    flex-direction: column;
+    width: 90%;
+    margin-left: auto;
+    margin-top: 100px;
+  }
+
+  .dashboard-container .dashboard-left {
+    width: 100%;
+    border-radius: 8px 8px 0 0;
+  }
+
+  .dashboard-container .dashboard-right {
+    width: 100%;
+    border-radius: 0 0 8px 8px;
+  }
+
+  .dashboard-title {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .dashboard-card {
+    padding: 15px 18px;
+  }
+
+  .dashboard-cards {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 530px) {
+  .dashboard-cards {
+    gap: unset;
+    justify-content: space-between;
+  }
+
+  .dashboard-title {
+    font-size: 21px;
+  }
+
+  .status-th {
+    min-width: 90px;
+  }
+
+  .dashboard-card {
+    gap: 10px;
+    padding: 10px 15px;
+  }
+
+  .dashboard-container .dashboard-right {
+    padding: 40px 20px;
+  }
+
+  .dashboard-box div {
+    flex-wrap: wrap;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 450px) {
+  .card-content {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .dashboard-cards {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .dashboard-card {
+    align-items: center;
+    gap: 20px;
+    display: inline-flex;
+    width: 90%;
+  }
+}
+
+@media (max-width: 968px) {
+  .recent-tickets {
+    text-align: center;
+  }
+
+  .ticket-cards {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .support-dashboard-cards,
+  .technician-dashboard-cards {
+    justify-content: center;
+  }
+
+  .ticket-summary {
+    text-align: center;
+    margin-top: 60px;
+  }
+
+  .support-dashboard-container,
+  .technician-dashboard-container {
+    padding: 30px 20px;
+  }
+
+  .support-search,
+  .technician-search {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .support-dashboard-cards,
+  .technician-dashboard-cards {
+    gap: 25px;
+  }
+
+  .support-search,
+  .technician-search {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .dashboard-search-input {
+    width: 95%;
+  }
+
+  .support-search button,
+  .technician-search button {
+    padding: 9px;
+    align-self: baseline;
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 450px) {
+  .dashboard-card.support,
+  .dashboard-card.technician {
+    padding: 10px 25px;
+    width: unset;
+  }
+
+  .card-content {
+    gap: 15px;
+    font-size: 16px;
+  }
+
+  .dashboard-search-input {
+    font-size: 15px;
+  }
+
+  .support-search button,
+  .technician-search button {
+    font-size: 15px;
+  }
+}

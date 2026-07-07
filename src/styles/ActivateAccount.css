@@ -1,0 +1,146 @@
+.activation-container {
+  background: #fff;
+  text-align: center;
+  padding: 30px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin-top: 70px;
+  margin-bottom: 70px;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 100%;
+}
+
+.activation-status {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.activation-status h2 {
+  color: #095397;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.activation-status p {
+  margin-bottom: 15px;
+  color: #555;
+  font-size: 16px;
+}
+
+.udsm-logo-activation {
+  width: 130px;
+  margin-bottom: 25px;
+}
+
+.activation-icon {
+  font-size: 50px;
+  margin: 15px 0;
+}
+
+.success-icon {
+  color: #4caf50;
+}
+
+.error-icon {
+  color: #f44336;
+}
+
+.loading-icon {
+  color: #2674bd;
+}
+
+.status-message {
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.status-success {
+  background-color: rgba(76, 175, 80, 0.1);
+  border: 1px solid rgba(76, 175, 80, 0.3);
+  color: #2e7d32;
+}
+
+.status-error {
+  background-color: rgba(244, 67, 54, 0.1);
+  border: 1px solid rgba(244, 67, 54, 0.3);
+  color: #c62828;
+}
+
+.status-loading {
+  background-color: rgba(38, 116, 189, 0.1);
+  border: 1px solid rgba(38, 116, 189, 0.3);
+  color: #095397;
+}
+
+.btn-activation {
+  font-family: "Nunito";
+  padding: 10px 20px;
+  outline: none;
+  border: none;
+  border-radius: 7px;
+  background-color: #2674bd;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.15s;
+  font-size: 16px;
+}
+
+.btn-activation:hover {
+  background-color: #1e5d98;
+}
+
+@media (max-width: 600px) {
+  .activation-container {
+    padding: 25px 30px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    width: 90%;
+  }
+
+  .activation-status h2 {
+    font-size: 22px;
+  }
+
+  .udsm-logo-activation {
+    width: 100px;
+  }
+}
+
+@media (max-width: 450px) {
+  .activation-container {
+    padding: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+
+  .activation-status h2 {
+    font-size: 20px;
+  }
+
+  .activation-status p {
+    font-size: 14px;
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}

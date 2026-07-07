@@ -1,0 +1,30 @@
+Hello {{ user.first_name }},
+
+You have received a new reply to your support ticket.
+
+REPLY DETAILS:
+From: {{ reply.sender.first_name }} {{ reply.sender.last_name }}
+Date: {{ reply.created_at|date:"F j, Y, g:i a" }}
+
+Message:
+{{ reply.message }}
+
+{% if reply.attachment %}
+Note: This reply includes an attachment. Please log in to view it.
+{% endif %}
+
+TICKET DETAILS:
+Ticket ID: #{{ ticket.id }}
+Subject: {{ ticket.title }}
+Category: {{ category_display }}
+Status: {{ status_display }}
+
+You can view the full conversation and respond by logging into your account.
+
+Thank you for using our support system.
+
+Best regards,
+UDSM Service Desk System
+
+---
+This is an automated message. Please do not reply to this email. 

@@ -1,0 +1,207 @@
+/* Import our custom Quill styles */
+@import "./quill-styles.css";
+
+.create-ticket-container {
+  margin-left: 70px;
+  padding: 20px;
+  padding-top: 30px;
+  padding-bottom: 60px;
+}
+
+.create-ticket-container h1 {
+  margin-bottom: 30px;
+}
+
+.create-ticket-container .form-group {
+  display: list-item;
+  list-style-type: none;
+  margin-bottom: 32px;
+}
+
+.create-ticket-container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.create-ticket-container input[type="text"],
+.create-ticket-container input[type="email"],
+.create-ticket-container textarea {
+  width: 100%;
+  max-width: 620px;
+  padding: 9px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.create-ticket-container textarea {
+  height: 170px;
+  border: 1px solid rgb(200, 200, 200);
+  outline: none;
+  resize: vertical;
+}
+
+.create-ticket-container textarea:focus {
+  border-color: #095397;
+}
+
+.remove-file-btn {
+  background: none;
+  border: none;
+  color: #ff4d4f;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+  transition: color 0.3s ease;
+}
+
+.remove-file-btn:hover {
+  color: #ff7875;
+}
+
+.remove-file-btn:focus {
+  outline: none;
+}
+
+.create-ticket-container select {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="black" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/><path d="M0 0h24v24H0z" fill="none"/></svg>');
+  background-repeat: no-repeat;
+  background-position-x: 98%;
+  background-position-y: 50%;
+  margin-bottom: 0;
+}
+
+.ql-container {
+  max-width: 620px;
+  height: 170px;
+  font-family: Nunito;
+  min-height: 170px;
+  border: 1px solid #ccc;
+  border-top: none;
+  margin-top: 0;
+}
+
+.ql-toolbar {
+  max-width: 620px;
+  margin-bottom: 0;
+  border: 1px solid #ccc;
+  border-bottom: none;
+}
+
+.ql-editor {
+  min-height: 130px;
+  max-width: 620px;
+  font-style: normal;
+  padding: 10px;
+}
+
+.create-ticket-container .file-upload-area {
+  border: 2px dashed #ccc;
+  border-radius: 4px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+  max-width: 600px;
+}
+
+.create-ticket-container .file-upload-area svg {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #888;
+}
+
+.create-ticket-container .file-upload-area p {
+  margin: 0;
+  color: #888;
+}
+
+.selected-file {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  gap: 8px;
+}
+
+.ticket-file-icon {
+  color: #2674bd;
+}
+
+.create-ticket-container .submit-button {
+  background-color: #2674bd;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.create-ticket-container .submit-button:hover {
+  background-color: #1e5d98;
+}
+
+@media (max-width: 1000px) {
+  .create-ticket-container {
+    margin-left: 5%;
+  }
+}
+
+@media (max-width: 768px) {
+  .create-ticket-container {
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .create-ticket-container h1 {
+    font-size: 28px;
+    margin-top: 60px;
+  }
+
+  .create-ticket-container .form-group {
+    margin-bottom: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .create-ticket-container {
+    padding: 20px;
+    margin-left: 0;
+    margin-bottom: 30px;
+  }
+
+  .create-ticket-container h1 {
+    font-size: 22px;
+    text-align: center;
+    margin-top: 70px;
+  }
+
+  .create-ticket-container input[type="text"],
+  .create-ticket-container input[type="email"],
+  .create-ticket-container select,
+  .create-ticket-container textarea,
+  .create-ticket-container .submit-button {
+    font-size: 14px;
+    width: 100%;
+  }
+
+  .create-ticket-container select {
+    max-width: unset;
+  }
+
+  .create-ticket-container .text-editor-toolbar button {
+    font-size: 12px;
+  }
+}

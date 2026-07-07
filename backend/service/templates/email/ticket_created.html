@@ -1,0 +1,81 @@
+{% load i18n %}
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>UDSM Service Desk Ticket Confirmation</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .header {
+        background-color: #2674bd;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        border-radius: 5px 5px 0 0;
+      }
+      .content {
+        padding: 20px;
+        border: 1px solid #ddd;
+        border-top: none;
+        border-radius: 0 0 5px 5px;
+      }
+      .ticket-details {
+        background-color: #f8f9fa;
+        padding: 15px;
+        border-left: 4px solid #2674bd;
+        margin: 20px 0;
+      }
+      .footer {
+        margin-top: 30px;
+        font-size: 12px;
+        color: #666;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>Ticket Confirmation</h1>
+    </div>
+    <div class="content">
+      <p>Hello {{ user.first_name }},</p>
+
+      <p>
+        Thank you for submitting a ticket to our support system. Your ticket has
+        been received and will be processed shortly.
+      </p>
+
+      <div class="ticket-details">
+        <h3>Ticket Details:</h3>
+        <p><strong>Ticket ID:</strong> #{{ ticket.id }}</p>
+        <p><strong>Subject:</strong> {{ ticket.title }}</p>
+        <p><strong>Category:</strong> {{ category_display }}</p>
+        <p><strong>Status:</strong> {{ status_display }}</p>
+      </div>
+
+      <p>
+        Our support team will review your request and respond as soon as
+        possible. You will receive notifications regarding any updates to your
+        ticket.
+      </p>
+
+      <p>
+        You can also check the status of your ticket by logging into your
+        account.
+      </p>
+
+      <p>Thank you for your patience.</p>
+
+      <p>Best regards,<br />DIT Help Desk System</p>
+    </div>
+    <div class="footer">
+      <p>This is an automated message. Please do not reply to this email.</p>
+    </div>
+  </body>
+</html>

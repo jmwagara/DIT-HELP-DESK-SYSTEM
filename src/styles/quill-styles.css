@@ -1,0 +1,5 @@
+/* Custom styles for React Quill */
+@import "react-quill-new/dist/quill.snow.css";
+
+/* Override source map comment to prevent errors */
+/* sourceMappingURL=quill.snow.css.map */

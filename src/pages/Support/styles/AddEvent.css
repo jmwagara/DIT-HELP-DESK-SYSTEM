@@ -1,0 +1,443 @@
+/* Reset any conflicting styles */
+.event-modal-overlay * {
+  box-sizing: border-box !important;
+}
+
+/* Modal Overlay - Ensure it shows on top of everything */
+.event-modal-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  background: rgba(0, 0, 0, 0.5) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 99999 !important;
+  padding: 20px !important;
+  box-sizing: border-box !important;
+  /* Ensure modal is visible */
+  visibility: visible !important;
+  opacity: 1 !important;
+  /* Prevent any transforms that might move it */
+  transform: none !important;
+  /* Ensure it's not affected by parent containers */
+  margin: 0 !important;
+}
+
+/* Main Container */
+.event-container {
+  position: relative !important;
+  background: white !important;
+  border-radius: 12px !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2) !important;
+  width: 100% !important;
+  max-width: 580px !important;
+  max-height: 90vh !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  margin: auto !important;
+  /* Ensure container is properly visible */
+  visibility: visible !important;
+  opacity: 1 !important;
+  transform: none !important;
+  /* Prevent any conflicting positioning */
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+}
+
+/* Header */
+.event-header {
+  padding: 24px 32px 20px;
+  border-bottom: 1px solid #e9ecef;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+}
+
+.add-event-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #6c757d;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.close-btn:hover {
+  background: #e9ecef;
+  color: #495057;
+}
+
+/* Form */
+.event-form {
+  padding: 24px 32px 32px;
+  overflow-y: auto;
+  flex: 1;
+  width: 520px;
+}
+
+/* Form Groups */
+.event-form-group {
+  margin-bottom: 24px;
+}
+
+.event-form-group label {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.event-form-group:last-of-type {
+  margin-bottom: 0;
+}
+
+/* Labels */
+.event-form-label {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  color: #495057;
+  font-size: 14px;
+}
+
+.event-label-icon {
+  margin-right: 8px;
+  color: #2674bd;
+  font-size: 16px;
+}
+
+/* Form Inputs */
+.event-form-input,
+.event-form-select,
+.event-form-textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s;
+  background: white;
+}
+
+.event-form-input:focus,
+.event-form-select:focus,
+.event-form-textarea:focus {
+  outline: none;
+  border-color: #2674bd;
+  box-shadow: 0 0 0 3px rgba(38, 116, 189, 0.1);
+}
+
+.event-form-input.error,
+.event-form-select.error,
+.event-form-textarea.error {
+  border-color: #dc3545;
+}
+
+.event-form-input.error:focus,
+.event-form-select.error:focus,
+.event-form-textarea.error:focus {
+  box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+}
+
+/* Textarea specific */
+.event-form-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.event-char-count {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #6c757d;
+  text-align: right;
+}
+
+/* DateTime Container */
+.event-datetime-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.event-datetime-info {
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border: 1px solid #e9ecef;
+}
+
+.event-datetime-display {
+  font-size: 13px;
+  color: #495057;
+  font-weight: 500;
+}
+
+/* Duration Info */
+.event-duration-info {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #e8f4f8;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #2674bd;
+  font-weight: 500;
+}
+
+/* Priority Options */
+.event-priority-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.event-priority-option {
+  cursor: pointer;
+  margin: 0;
+}
+
+.event-priority-option input[type="radio"] {
+  display: none;
+}
+
+.event-priority-label {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  transition: all 0.2s;
+  background: white;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.event-priority-option input[type="radio"]:checked + .event-priority-label {
+  background: #f8f9fa;
+  border-color: currentColor;
+}
+
+.event-priority-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+/* Upload Button */
+.event-upload-btn {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  background: #f8f9fa;
+  border: 2px dashed #ced4da;
+  border-radius: 8px;
+  color: #6c757d;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+  font-size: 14px;
+  width: 100%;
+  justify-content: center;
+}
+
+.event-upload-btn:hover {
+  background: #e9ecef;
+  border-color: #adb5bd;
+  color: #495057;
+}
+
+.event-upload-icon {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+/* Files List */
+.event-files-list {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.event-file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #e9ecef;
+}
+
+.event-file-name {
+  font-size: 13px;
+  color: #495057;
+  flex: 1;
+  margin-right: 12px;
+}
+
+.event-remove-file-btn {
+  background: none;
+  border: none;
+  color: #dc3545;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.event-remove-file-btn:hover {
+  background: #f5c6cb;
+  color: #721c24;
+}
+
+/* Error Messages */
+.event-field-error {
+  display: block;
+  color: #dc3545;
+  font-size: 12px;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.event-form-error {
+  padding: 12px 16px;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  color: #721c24;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Form Actions */
+.event-form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e9ecef;
+}
+
+.event-save-btn,
+.event-cancel-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 100px;
+}
+
+.event-save-btn {
+  background: #2674bd;
+  color: white;
+}
+
+.event-save-btn:hover:not(:disabled) {
+  background: #1e5d98;
+}
+
+.event-save-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.event-cancel-btn {
+  background: #6c757d;
+  color: white;
+}
+
+.event-cancel-btn:hover:not(:disabled) {
+  background: #545862;
+}
+
+.event-cancel-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .event-modal-overlay {
+    padding: 10px;
+  }
+
+  .event-container {
+    max-width: 100%;
+    max-height: 95vh;
+  }
+
+  .event-header {
+    padding: 20px 24px 16px;
+  }
+
+  .add-event-title {
+    font-size: 20px;
+  }
+
+  .event-form {
+    padding: 20px 24px 24px;
+    width: unset;
+  }
+
+  .event-priority-container {
+    grid-template-columns: 1fr;
+  }
+
+  .event-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .event-save-btn,
+  .event-cancel-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .event-header {
+    padding: 16px 20px 12px;
+  }
+
+  .event-form {
+    padding: 16px 20px 20px;
+  }
+
+  .event-form-group {
+    margin-bottom: 20px;
+  }
+
+  .event-form-actions {
+    margin-top: 24px;
+    padding-top: 20px;
+  }
+}

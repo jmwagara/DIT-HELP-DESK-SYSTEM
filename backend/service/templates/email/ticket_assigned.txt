@@ -1,0 +1,24 @@
+Hello {{ user.first_name }},
+
+We're writing to inform you that your ticket has been assigned to a support staff member.
+
+ASSIGNMENT INFORMATION:
+Department: {{ assigned_to.department }}
+
+TICKET DETAILS:
+Ticket ID: #{{ ticket.id }}
+Subject: {{ ticket.title }}
+Category: {{ category_display }}
+Status: {{ status_display }}
+
+
+This means your ticket is now being handled and you should receive further updates soon.
+You can check the full details of your ticket by logging into your account.
+
+Thank you for your patience.
+
+Best regards,
+UDSM Service Desk System
+
+---
+This is an automated message. Please do not reply to this email. 
